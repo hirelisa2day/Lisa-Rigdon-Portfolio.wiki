@@ -1,6 +1,6 @@
 ## Welcome to Lisa Rigdon's Technical & Business Communications Portfolio
 
-![Lisa Rigdon Headshot](url)
+![Lisa Rigdon Headshot](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Headshot.png)
 
 # Table of Contents
 1. [My Topic Title](##Heading-1)
