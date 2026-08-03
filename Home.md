@@ -12,7 +12,10 @@
 ## Video Scripts
 Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
 
-
+<div align="left">
+<a href="https://vimeo.com/709545850">
+<img src= "https://vimeo.com/709545850">
+</div>
 
 [STANHOPE AI promo video](https://vimeo.com/709545850)
 
