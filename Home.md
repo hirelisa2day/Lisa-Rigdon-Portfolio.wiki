@@ -7,24 +7,41 @@
 2. [My topic subtitle](##Heading-Potato)
 
 
+***
+
 ## Video Scripts
 Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
 
-![YRE Video](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/yre_manifesto_video-240p.mp4)
+
 
 [STANHOPE AI promo video](https://vimeo.com/709545850)
 
 [Pfizer explainer: MI EDGE](https://vimeo.com/786134355)
 
+***
+
+## Industry Articles
 
 
-## Heading Potato
-
-
-
-## Heading Dog
 
 ***
+
+## Case Studies
+
+***
+
+## Technical Documentation Methods
+
+***
+
+## Work Instructions & Standard Operating Procedures
+
+***
+
+## Email Workflow & Nurturing Campaigns
+
+***
+
 
 #### Contact Lisa today!
 [hirelisa2day@gmail.com](mailto:hirelisa2day@gmail.com)
