@@ -42,6 +42,8 @@ Note that while I was contracted to write the scripts, all the visuals were crea
 ***
 
 ## Case Studies
+![Dynamic Forecasting Tool Boosts Efficiency & Satisfaction Case study](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Blinded-Financial-Case-Study-compressed.pdf)
+
 
 ***
 
