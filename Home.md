@@ -7,7 +7,12 @@
 2. [My topic subtitle](##Heading-Potato)
 
 
-## Heading 1
+## Video Scripts
+Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
+
+[STANHOPE AI promo video](https://vimeo.com/709545850)
+
+[Pfizer explainer: MI EDGE](https://vimeo.com/786134355)
 
 
 
