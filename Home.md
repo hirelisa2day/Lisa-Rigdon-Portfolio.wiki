@@ -1,4 +1,4 @@
-## Welcome to Lisa Rigdon's Technical & Business Communications Portfolio
+# Welcome to Lisa Rigdon's Technical & Business Communications Portfolio
 
 ![Lisa Rigdon Headshot](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Headshot-Resized.png)
 
@@ -8,6 +8,10 @@
 
 
 ***
+
+# Technical Communications Methodology
+
+
 
 ## Video Scripts
 Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
@@ -42,7 +46,7 @@ Note that while I was contracted to write the scripts, all the visuals were crea
 ***
 
 ## Case Studies
-![Dynamic Forecasting Tool Boosts Efficiency & Satisfaction Case study](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Blinded-Financial-Case-Study-compressed.pdf)
+
 
 
 ***
