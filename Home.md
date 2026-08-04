@@ -15,6 +15,8 @@
 
 ![Problem Method Solution Process](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Git%20Hub%20Visuals%202.jpg)
 
+![Problem Solution for SWIs](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Git%20Hub%20Visuals%203.png)
+
 ## Video Scripts
 Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
 
