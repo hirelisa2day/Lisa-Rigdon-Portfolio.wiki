@@ -2,13 +2,6 @@
 
 ![Lisa Rigdon Headshot](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Headshot-Resized.png)
 
-# Table of Contents
-1. [Technical Communications Approach](#Technical-Communications-Approach)
-2. [Project & Writing Samples](#Project-&-Writing-Samples)
-3. [Video Scripts](##Video-Scripts)
-4. [Industry Articles](##Industry-Articles)
-5. [Case Studies](##Case-Studies)
-
 ***
 
 # Technical Communications Approach
@@ -80,10 +73,3 @@ Note that while I was contracted to write the scripts, all the visuals were crea
 [hirelisa2day@gmail.com](mailto:hirelisa2day@gmail.com)
 
 ***
-
-
-| Document Type | Description |
---- | ---
-| Concept | BLAH BLAH BLAH |
-| Stuff | BLAH BLAH BLAH| 
-| Potato | BLAH BLAH BLAH |
