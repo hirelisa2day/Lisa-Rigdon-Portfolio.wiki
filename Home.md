@@ -47,7 +47,6 @@ Note that while I was contracted to write the scripts, all the visuals were crea
 ## Industry Articles
 
 
-
 ***
 
 ## Case Studies
