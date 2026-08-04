@@ -3,9 +3,11 @@
 ![Lisa Rigdon Headshot](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Headshot-Resized.png)
 
 # Table of Contents
-1. [My Topic Title](##Heading-1)
-2. [My topic subtitle](##Heading-Potato)
-
+1. [Technical Communications Approach](#Technical-Communications-Approach)
+2. [Project & Writing Samples](#Project-&-Writing-Samples)
+3. [Video Scripts](##Video-Scripts)
+4. [Industry Articles](##Industry-Articles)
+5. [Case Studies](##Case-Studies)
 
 ***
 
@@ -16,6 +18,12 @@
 ![Problem Method Solution Process](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Git%20Hub%20Visuals%202.jpg)
 
 ![Problem Solution for SWIs](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Git%20Hub%20Visuals%203.png)
+
+***
+
+# Project & Writing Samples
+
+***
 
 ## Video Scripts
 Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
