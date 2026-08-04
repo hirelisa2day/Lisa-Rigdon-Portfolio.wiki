@@ -9,9 +9,11 @@
 
 ***
 
-# Technical Communications Methodology
+# Technical Communications Approach
 
+**Working with global companies and foundations makes it difficult to share my work due to NDAs, but I can tell you how I solved communication problems.**
 
+![Problem Method Solution Process](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Git%20Hub%20Visuals%202.jpg)
 
 ## Video Scripts
 Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
