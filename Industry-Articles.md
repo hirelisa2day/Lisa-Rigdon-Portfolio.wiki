@@ -1,5 +1,3 @@
-## Showcasing Business Partners as Problem Solvers
-
 When I sat in on prospect and customer meetings, I heard some of the most common questions and pain points. Those conversations inspired me to write articles that offered thoughtful and well-researched answers.
 
 
