@@ -18,52 +18,14 @@
 
 ***
 
-## Video Scripts
-Note that while I was contracted to write the scripts, all the visuals were created by Danny Rubyono and his team at [Duro Campagnie](https://durocompagnie.com/).
+## Check out my other pages to see shareable samples of my work.
 
-<div align "left">
-<a href= "https://vimeo.com/709545850">
-<img src="https://vumbnail.com/709545850.jpg" />
-</div>
-
-<div align "left">
-<a href= "https://vimeo.com/786134355">
-<img src="https://vumbnail.com/786134355.jpg" />
-</div>
-
-<div align "left">
-<a href= "https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/litter_less_campaign_promo_video-240p.mp4">
-
-</div>
-
-<div align "left">
-<a href= "https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/yre_manifesto_video-240p.mp4 ">
-
-</div>
-
-
-***
-
-## Industry Articles
-
-
-***
-
-## Case Studies
-
-
-
-***
-
-## Technical Documentation Methods
-
-***
-
-## Work Instructions & Standard Operating Procedures
-
-***
-
-## Email Workflow & Nurturing Campaigns
+* Video Scripts
+* Industry Articles
+* Case Studies
+* Technical Documentation Methods
+* Work Instructions & Standard Operating Procedures
+* Email Workflow & Nurturing Campaigns
 
 ***
 
