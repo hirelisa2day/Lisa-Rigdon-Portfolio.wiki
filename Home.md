@@ -20,12 +20,13 @@
 
 ## Check out my other pages to see shareable samples of my work.
 
-* Industry Articles
-* Video Scripts
 * Case Studies
-* Technical Documentation Methods
-* Work Instructions & Standard Operating Procedures
 * Email Workflow & Nurturing Campaigns
+* Industry Articles
+* Technical Documentation Methods
+* Video Scripts
+* Work Instructions & Standard Operating Procedures
+
 
 ***
 
