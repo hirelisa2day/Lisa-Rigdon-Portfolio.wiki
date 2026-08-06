@@ -2,9 +2,6 @@ It has been my privilege to watch business partnerships grow and become mutually
 
 |Title |Download Link|
 --- | ---
-| ee|[e](e00)|
-|ee|[e](000)|
-|ee|[e](000)|
-|eee|[33](44)|
-|ee|[33](333)|
-|33|[333](33)|
+|Dynamic Forecasting Tool Boosts Efficiency & Satisfaction|[Blinded-Financial-Case-Study-compressed.pdf](https://github.com/user-attachments/files/30768645/Blinded-Financial-Case-Study-compressed.pdf)|
+|Modernizing inventory management with a web app for improved data access and increased productivity.|[Cascade-Meats-Case-Study-Compressed.pdf](https://github.com/user-attachments/files/30768667/Cascade-Meats-Case-Study-Compressed.pdf)|
+|Online Portal Improves Customer Service|[Simplicity-Keystone-Case-Study-Compressed.pdf](https://github.com/user-attachments/files/30768758/Simplicity-Keystone-Case-Study-Compressed.pdf)|
