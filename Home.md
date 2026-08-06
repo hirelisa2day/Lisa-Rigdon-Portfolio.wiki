@@ -20,8 +20,8 @@
 
 ## Check out my other pages to see shareable samples of my work.
 
-* Video Scripts
 * Industry Articles
+* Video Scripts
 * Case Studies
 * Technical Documentation Methods
 * Work Instructions & Standard Operating Procedures
