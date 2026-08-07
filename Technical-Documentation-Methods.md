@@ -1,4 +1,4 @@
-## Follow Standard Forms or Build What Works for Your Team?
+## Follow Standard Formats or Build What Works for Your Team?
 
 In previous roles, I've received training on staying ISO compliant and have created standard operating procedures (SOPs) and standard work instructions (SWIs) to meet those criteria.  For highly regulated industries, ISO makes sense. 
 
