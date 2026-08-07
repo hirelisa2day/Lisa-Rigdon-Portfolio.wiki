@@ -25,7 +25,7 @@
 * [[Industry Articles]]
 * [[Technical Documentation Methods]]
 * [[Video Scripts]]
-* [[Work Instructions & Standard Operating Procedures]]
+
 
 
 ***
