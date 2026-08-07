@@ -1,0 +1,14 @@
+## Follow Standard Forms or Build What Works for Your Team?
+
+In previous roles, I've received training on staying ISO compliant and have created standard operating procedures (SOPs) and standard work instructions (SWIs) to meet those criteria.  For highly regulated industries, ISO makes sense. 
+
+**But ISO isn't for everyone.** 
+
+Sometimes you have to break from the format when it doesn't make sense for your audience.
+
+## Here is my audience-focused approach to building technical documentation:
+![Building Audience Documentation Questions](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Git%20Hub%20Visuals%207.png)
+
+
+
+ 
