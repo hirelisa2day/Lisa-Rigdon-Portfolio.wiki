@@ -12,24 +12,8 @@
 
 ![Problem Solution for SWIs](https://github.com/hirelisa2day/Lisa-Rigdon-Portfolio/blob/main/Git%20Hub%20Visuals%203.png)
 
-***
-
-# Project & Writing Samples
 
 ***
-
-## Check out my other pages to see shareable samples of my work.
-
-* [[Case Studies]]
-* [[Email Workflow & Nurturing Campaigns]]
-* [[Industry Articles]]
-* [[Technical Documentation Methods]]
-* [[Video Scripts]]
-
-
-
-***
-
 
 #### Contact Lisa today!
 [hirelisa2day@gmail.com](mailto:hirelisa2day@gmail.com)
