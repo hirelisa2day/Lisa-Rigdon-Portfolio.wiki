@@ -4,14 +4,16 @@ I've written several articles to prove the depth and breadth of my company's exp
 
 |Title |Download Link|
 --- | ---
-|How Manufacturers Can Start Fixing the Skilled Labor Shortage|[Link](How-Manufacturers-Can-Start-Fixing-the-Skilled-Labor-Shortage.pdf)|
-|How Much Does Software Development Cost?|[Link](How-Much-Does-Software-Development-Cost.pdf)|
-|Best Mobile App Options: How Much are They?|[Link](Best-Mobile-App-Options.pdf)|
-|Field Service Management Software: Top 5 Q&A|[Link](Field-Service-Management-Software.pdf)|
+|Best Mobile App Options: How Much are They?|[Download](https://github.com/user-attachments/files/30687952/Best-Mobile-App-Options-How-Much-are-They.pdf)|
+|Field Service Management Software: Top 5 Q&A|[Download](https://github.com/user-attachments/files/30688266/Field-Service-Management-Software-Top-5-Q-A.pdf)|
+|How Manufacturers can Start Fixing the Skilled Labor Shortage|[Download](https://github.com/user-attachments/files/30688283/How-Manufacturers-Can-Start-Fixing-the-Skilled-Labor-Shortage.pdf)|
+|How Much Does Software Development Cost?|[Download](https://github.com/user-attachments/files/30688396/How-Much-Does-Software-Development-Cost.pdf)|
+|How Sales Enablement Supercharges Sales Readiness|[Download](https://github.com/user-attachments/files/30688411/How-Sales-Enablement-Supercharges-Sales-Readiness.pdf)|
+|How to Make Your Brand Trusted Throughout the Industry|[Download](https://github.com/user-attachments/files/30688425/How-to-Make-Your-Brand-Trusted-Throughout-the-Industry.pdf)|
 
 |Title |Online Link|
 --- | ---
-|The Freshwater Trust awarded $1 million grant to reduce flood risk|[Link](https://thefreshwatertrust.org/the-freshwater-trust-awarded-1-million-grant-to-reduce-flood-risk)|
+|The Freshwater Trust awarded $1 million grant to reduce flood risk|[Online](https://thefreshwatertrust.org/the-freshwater-trust-awarded-1-million-grant-to-reduce-flood-risk)|
 
 
 
